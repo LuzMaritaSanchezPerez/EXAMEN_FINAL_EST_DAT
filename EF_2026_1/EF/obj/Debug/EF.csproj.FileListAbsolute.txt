@@ -1,0 +1,10 @@
+C:\Users\jhoin\source\repos\EF_2026_1\EF\bin\Debug\EF.exe.config
+C:\Users\jhoin\source\repos\EF_2026_1\EF\bin\Debug\EF.exe
+C:\Users\jhoin\source\repos\EF_2026_1\EF\bin\Debug\EF.pdb
+C:\Users\jhoin\source\repos\EF_2026_1\EF\bin\Debug\Clases.dll
+C:\Users\jhoin\source\repos\EF_2026_1\EF\bin\Debug\Clases.pdb
+C:\Users\jhoin\source\repos\EF_2026_1\EF\obj\Debug\EF.csproj.AssemblyReference.cache
+C:\Users\jhoin\source\repos\EF_2026_1\EF\obj\Debug\EF.csproj.CoreCompileInputs.cache
+C:\Users\jhoin\source\repos\EF_2026_1\EF\obj\Debug\EF.csproj.Up2Date
+C:\Users\jhoin\source\repos\EF_2026_1\EF\obj\Debug\EF.exe
+C:\Users\jhoin\source\repos\EF_2026_1\EF\obj\Debug\EF.pdb
